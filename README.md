@@ -24,3 +24,8 @@ Only local, single-user use is supported. A corrupt JSON file raises an error. N
 
 ## Release
 CONDITIONAL for non-sensitive, single-user local use; review the risk register before broader use.
+## Assignment 6 — Low-code Prototype
+
+[Open Task Tracker in Appsmith](https://app.appsmith.com/app/my-first-application/page1-6b0dbbb05e0df5cfae4d8a1b)
+
+The Appsmith prototype stores tasks separately from the Python CLI.
